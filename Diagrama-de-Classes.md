@@ -3,5 +3,5 @@
 
 
 ### Diagrama de Classes - 003 Aprovação de Afiliação
-<img width="2214" height="1420" alt="image" src="https://github.com/user-attachments/assets/84b827e7-eb10-4058-93ac-6dc6ac7d1a65" />
 
+<img width="1107" height="710" alt="Captura de Tela 2025-09-20 às 19 03 59" src="https://github.com/user-attachments/assets/b292bfd1-742d-4368-9a9d-8b2ca8a3d7c0" />

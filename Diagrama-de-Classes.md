@@ -1,11 +1,14 @@
 ### Diagrama de Classes - 002 Solicitação de Afiliação
-<img width="1022" height="690" alt="Captura de Tela 2025-09-20 às 19 02 35" src="https://github.com/user-attachments/assets/745bca80-bb25-4be2-84ce-40f85096ca5b" />
+<img width="1146" height="724" alt="image" src="https://github.com/user-attachments/assets/b18ff05b-4f4b-41f8-bcbc-f17187748fe5" />
 
 * ** CandidatoVoluntario - PF -> PerfilVoluntario
 
 
 ### Diagrama de Classes - 003 Aprovação de Afiliação
 
-<img width="1107" height="710" alt="Captura de Tela 2025-09-20 às 19 03 59" src="https://github.com/user-attachments/assets/b292bfd1-742d-4368-9a9d-8b2ca8a3d7c0" />
+<img width="1146" height="724" alt="image" src="https://github.com/user-attachments/assets/93064b7f-7878-460b-9c3b-2f6b342e96d1" />
 
 * **Representante - 
+
+### Diagrama de Classes - Consolidado
+<img width="1146" height="724" alt="image" src="https://github.com/user-attachments/assets/745de1a4-ebe0-4611-927d-902cb7be680c" />

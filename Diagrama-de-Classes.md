@@ -11,4 +11,5 @@
 * **Representante - 
 
 ### Diagrama de Classes - Consolidado
-<img width="1146" height="724" alt="image" src="https://github.com/user-attachments/assets/745de1a4-ebe0-4611-927d-902cb7be680c" />
+
+<img width="1059" height="724" alt="image" src="https://github.com/user-attachments/assets/dd379b10-abed-475e-afba-aac947b24c39" />

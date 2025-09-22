@@ -1,3 +1,5 @@
+
+***
 ### Descrição
  Em nosso projeto, a animação tem como objetivo conscientizar sobre a importância da economia de energia elétrica no ambiente residencial. Por meio de uma narrativa interativa, apresentamos situações do cotidiano em que os moradores podem adotar práticas simples e eficazes para reduzir o consumo de energia, como apagar as luzes ao sair de um cômodo, desligar aparelhos em stand-by e optar por equipamentos de maior eficiência energética. E se encaixa no Objetivo de Desenvolvimento Sustentável (ODS) 7 – Energia Acessível e Limpa.
 
@@ -34,3 +36,5 @@
  Com essas ideias, montamos o storyboard, como guia para estruturar as cenas e decidir a ordem em que seriam apresentadas, nele colocamos as cenas, as falas e como seria a ordem cronológica de cada uma delas, o que ajudou a visualizar o resultado antes mesmo da animação ser criada.
 
  Em seguida, planejamos a construção no Alice, escolhendo personagens, algumas movimentações dos personagens, cenários e implementamos as falas que haviam sido pré-montadas no storyboard. E para executar tudo organizamos um cronograma simples, dividindo as tarefas em: criação das cenas, testes de funcionamento e ajustes finais.
+
+***

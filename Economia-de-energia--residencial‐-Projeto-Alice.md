@@ -6,4 +6,4 @@
 
 #### Cena 1 – Luzes acesas sem necessidade
 * As moradoras saem para passear e, ao voltarem para casa, percebem que todas as luzes estavam acesas e alguns aparelhos ainda ligados, nesse instante, se dão conta de que pequenas distrações podem resultar em um grande desperdício, aumentando os gastos e também afetando o meio ambiente.
-###<img width="1600" height="1448" alt="image" src="https://github.com/user-attachments/assets/e0b6d3cd-06ae-4d82-9971-5899a4135709" />
+<img width="705" height="606" alt="image" src="https://github.com/user-attachments/assets/4ec58156-2076-42a2-ab14-926afdefd20f" />

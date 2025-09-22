@@ -1,1 +1,2 @@
+## Descrição
 ##### Nosso projeto, a animação tem como objetivo conscientizar sobre a importância da economia de energia elétrica no ambiente residencial. Por meio de uma narrativa interativa, apresentamos situações do cotidiano em que os moradores podem adotar práticas simples e eficazes para reduzir o consumo de energia, como apagar as luzes ao sair de um cômodo, desligar aparelhos em stand-by e optar por equipamentos de maior eficiência energética. E se encaixa no Objetivo de Desenvolvimento Sustentável (ODS) 7 – Energia Acessível e Limpa.

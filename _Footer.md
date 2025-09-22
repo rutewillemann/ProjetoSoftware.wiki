@@ -1,5 +1,5 @@
 # Este projeto está sendo desenvolvido por:
 
-### Fabyani Tiva Yan (RA: 10431845)
+### Fabyani Tiva Yan (RA: 10431835)
 
 ### Rute Willemann (RA: 10436781)

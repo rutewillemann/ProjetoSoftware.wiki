@@ -31,6 +31,6 @@
 ### Planejamento da execução
 ####Para organizar a execução do projeto, primeiro definimos o tema principal: economia de energia residencial. Depois pensamos em quais situações do dia a dia poderiam ser representadas de forma clara na animação, como apagar luzes, desligar aparelhos em stand-by, trocar lâmpadas por LED e passar a mensagem da nossa ODS escolhida.
 
-####Com essas ideias, montamos o storyboard, como guia para estruturar as cenas e decidir a ordem em que seriam apresentadas, nele colocamos as cenas, as falas e como seria a ordem cronológica de cada uma delas, o que ajudou a visualizar o resultado antes mesmo da animação ser criada.
+Com essas ideias, montamos o storyboard, como guia para estruturar as cenas e decidir a ordem em que seriam apresentadas, nele colocamos as cenas, as falas e como seria a ordem cronológica de cada uma delas, o que ajudou a visualizar o resultado antes mesmo da animação ser criada.
 
-####Em seguida, planejamos a construção no Alice, escolhendo personagens, algumas movimentações dos personagens, cenários e implementamos as falas que haviam sido pré-montadas no storyboard. E para executar tudo organizamos um cronograma simples, dividindo as tarefas em: criação das cenas, testes de funcionamento e ajustes finais.
+Em seguida, planejamos a construção no Alice, escolhendo personagens, algumas movimentações dos personagens, cenários e implementamos as falas que haviam sido pré-montadas no storyboard. E para executar tudo organizamos um cronograma simples, dividindo as tarefas em: criação das cenas, testes de funcionamento e ajustes finais.

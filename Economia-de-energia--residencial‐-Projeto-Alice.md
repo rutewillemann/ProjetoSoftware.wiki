@@ -1,8 +1,8 @@
 ### Descrição
-##### Em nosso projeto, a animação tem como objetivo conscientizar sobre a importância da economia de energia elétrica no ambiente residencial. Por meio de uma narrativa interativa, apresentamos situações do cotidiano em que os moradores podem adotar práticas simples e eficazes para reduzir o consumo de energia, como apagar as luzes ao sair de um cômodo, desligar aparelhos em stand-by e optar por equipamentos de maior eficiência energética. E se encaixa no Objetivo de Desenvolvimento Sustentável (ODS) 7 – Energia Acessível e Limpa.
+ Em nosso projeto, a animação tem como objetivo conscientizar sobre a importância da economia de energia elétrica no ambiente residencial. Por meio de uma narrativa interativa, apresentamos situações do cotidiano em que os moradores podem adotar práticas simples e eficazes para reduzir o consumo de energia, como apagar as luzes ao sair de um cômodo, desligar aparelhos em stand-by e optar por equipamentos de maior eficiência energética. E se encaixa no Objetivo de Desenvolvimento Sustentável (ODS) 7 – Energia Acessível e Limpa.
 
 ### Storyboard
-##### No desenvolvimento da animação, elaboramos um storyboard como etapa de planejamento, para organizar as ideias e estruturar a sequência das cenas, permitindo visualizar previamente como cada situação seria apresentada ao longo da narrativa. O storyboard foi pensado de forma a transmitir a mensagem do nosso tema, mostrando o cotidiano de uma residência e as atitudes relacionadas ao uso consciente de energia elétrica.
+ No desenvolvimento da animação, elaboramos um storyboard como etapa de planejamento, para organizar as ideias e estruturar a sequência das cenas, permitindo visualizar previamente como cada situação seria apresentada ao longo da narrativa. O storyboard foi pensado de forma a transmitir a mensagem do nosso tema, mostrando o cotidiano de uma residência e as atitudes relacionadas ao uso consciente de energia elétrica.
 
 #### Cena 1 – Luzes acesas sem necessidade
 * As moradoras saem para passear e, ao voltarem para casa, percebem que todas as luzes estavam acesas e alguns aparelhos ainda ligados, nesse instante, se dão conta de que pequenas distrações podem resultar em um grande desperdício, aumentando os gastos e também afetando o meio ambiente.
@@ -29,8 +29,8 @@
 <img width="705" height="606" alt="image" src="https://github.com/user-attachments/assets/9417423a-08b7-49d6-8c4f-26960b8233bf" />
 
 ### Planejamento da execução
-#### Para organizar a execução do projeto, primeiro definimos o tema principal: economia de energia residencial. Depois pensamos em quais situações do dia a dia poderiam ser representadas de forma clara na animação, como apagar luzes, desligar aparelhos em stand-by, trocar lâmpadas por LED e passar a mensagem da nossa ODS escolhida.
+ Para organizar a execução do projeto, primeiro definimos o tema principal: economia de energia residencial. Depois pensamos em quais situações do dia a dia poderiam ser representadas de forma clara na animação, como apagar luzes, desligar aparelhos em stand-by, trocar lâmpadas por LED e passar a mensagem da nossa ODS escolhida.
 
-#### Com essas ideias, montamos o storyboard, como guia para estruturar as cenas e decidir a ordem em que seriam apresentadas, nele colocamos as cenas, as falas e como seria a ordem cronológica de cada uma delas, o que ajudou a visualizar o resultado antes mesmo da animação ser criada.
+ Com essas ideias, montamos o storyboard, como guia para estruturar as cenas e decidir a ordem em que seriam apresentadas, nele colocamos as cenas, as falas e como seria a ordem cronológica de cada uma delas, o que ajudou a visualizar o resultado antes mesmo da animação ser criada.
 
-#### Em seguida, planejamos a construção no Alice, escolhendo personagens, algumas movimentações dos personagens, cenários e implementamos as falas que haviam sido pré-montadas no storyboard. E para executar tudo organizamos um cronograma simples, dividindo as tarefas em: criação das cenas, testes de funcionamento e ajustes finais.
+ Em seguida, planejamos a construção no Alice, escolhendo personagens, algumas movimentações dos personagens, cenários e implementamos as falas que haviam sido pré-montadas no storyboard. E para executar tudo organizamos um cronograma simples, dividindo as tarefas em: criação das cenas, testes de funcionamento e ajustes finais.

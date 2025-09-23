@@ -7,4 +7,4 @@
 
 ### Diagrama de Classes - Consolidado
 
-<img width="1059" height="724" alt="image" src="https://github.com/user-attachments/assets/dd379b10-abed-475e-afba-aac947b24c39" />
+<img width="1325" height="520" alt="image" src="https://github.com/user-attachments/assets/045c7515-7445-41e7-894e-a6a59d88495a" />

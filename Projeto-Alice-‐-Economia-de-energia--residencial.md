@@ -3,6 +3,8 @@
 ### Descrição
  Em nosso projeto, a animação tem como objetivo conscientizar sobre a importância da economia de energia elétrica no ambiente residencial. Por meio de uma narrativa interativa, apresentamos situações do cotidiano em que os moradores podem adotar práticas simples e eficazes para reduzir o consumo de energia, como apagar as luzes ao sair de um cômodo, desligar aparelhos em stand-by e optar por equipamentos de maior eficiência energética. E se encaixa no Objetivo de Desenvolvimento Sustentável (ODS) 7 – Energia Acessível e Limpa.
 
+***
+
 ### Storyboard
  No desenvolvimento da animação, elaboramos um storyboard como etapa de planejamento, para organizar as ideias e estruturar a sequência das cenas, permitindo visualizar previamente como cada situação seria apresentada ao longo da narrativa. O storyboard foi pensado de forma a transmitir a mensagem do nosso tema, mostrando o cotidiano de uma residência e as atitudes relacionadas ao uso consciente de energia elétrica.
 
@@ -29,6 +31,8 @@
 #### Cena 6 - Encerramento
 * Para encerrar, as moradoras se reúnem para destacar que cada pequena atitude contribui para um futuro sustentável. Elas lembram do ODS 7 da ONU, que busca garantir energia confiável, moderna e acessível a todos, e reforçam que economizar em casa ajuda o mundo a ter uma energia mais limpa e justa.
 <img width="705" height="606" alt="image" src="https://github.com/user-attachments/assets/9417423a-08b7-49d6-8c4f-26960b8233bf" />
+
+***
 
 ### Planejamento da execução
  Para organizar a execução do projeto, primeiro definimos o tema principal: economia de energia residencial. Depois pensamos em quais situações do dia a dia poderiam ser representadas de forma clara na animação, como apagar luzes, desligar aparelhos em stand-by, trocar lâmpadas por LED e passar a mensagem da nossa ODS escolhida.

@@ -16,24 +16,7 @@
 
 ### Diagrama de Classes - 003 Aprovação de Afiliação
 
-<img width="1146" height="724" alt="image" src="https://github.com/user-attachments/assets/93064b7f-7878-460b-9c3b-2f6b342e96d1" />
-
-* Representante 1 — * Recomendacao
-* Representante 1 — * Afiliacao
-* Representante 1 — * ValidadorCandidato
-* Recomendacao * — 1 CandidatoVoluntario
-* CandidatoVoluntario 1 — 0..1 Afiliacao
-* Afiliacao * — 1 ServicoAprovacaoAfiliacao
-* Afiliacao 1 — 1 Email
-* ONG/Campanhas 1 — * Recomendacao
-* ServicoAprovacaoAfiliacao * — 0..1 Rejeicao
-* Email * — * Rejeicao
-* CandidatoVoluntario 1 — 1 GeradorCredenciais
-* CandidatoVoluntario 1 — * Email
-* Email 1 — * Recomendacao
-* ONG/Campanhas * — 1 GeradorCredenciais
-* ServicoAprovacaoAfiliacao 1 — * Email
-* ValidadorCandidato 1 — * ServicoAprovacaoAfiliacao
+<img width="1047" height="552" alt="image" src="https://github.com/user-attachments/assets/e970fd79-28ed-4073-8ca1-a4add044b7dd" />
 
 ### Diagrama de Classes - Consolidado
 

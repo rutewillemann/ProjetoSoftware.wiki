@@ -3,4 +3,4 @@
 
 
 ## Diagrama de Classes de Projeto
-<img width="1562" height="576" alt="image" src="https://github.com/user-attachments/assets/36a97b47-5146-489e-a90d-c49cc13fb81c" />
+<img width="674" height="404" alt="image" src="https://github.com/user-attachments/assets/c7c22cb4-3801-4693-86a4-0a6c0dd3177c" />

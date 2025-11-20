@@ -1,8 +1,8 @@
 ## Diagrama de Classes de Domínio - Revisado
-<img width="1620" height="1893" alt="image" src="https://github.com/user-attachments/assets/3546025e-fd94-4281-a8b0-566c824dcf38" />
+<img width="1080" height="1262" alt="image" src="https://github.com/user-attachments/assets/3546025e-fd94-4281-a8b0-566c824dcf38" />
 
 ## MER originado do Mapeamento de Objetos para o Modelo Relacional
-<img width="1620" height="815" alt="Captura de Tela 2025-11-20 às 19 04 43" src="https://github.com/user-attachments/assets/5e5e0ff9-f665-4d9e-8f70-901af8172a0f" />
+<img width="1080" height="543" alt="Captura de Tela 2025-11-20 às 19 04 43" src="https://github.com/user-attachments/assets/5e5e0ff9-f665-4d9e-8f70-901af8172a0f" />
 
 
 ## Script de Construção do Banco de Dados correspondente ao MER

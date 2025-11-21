@@ -16,6 +16,7 @@ O comportamento foi modelado através do [Diagrama de Sequência](https://github
 
 
 # Código Fonte
-Disponível na página [Code](https://github.com/rutewillemann/ProjetoSoftware/tree/main/scr) desde repositório 
+Disponível na página [Code](https://github.com/rutewillemann/ProjetoSoftware/tree/main/scr) deste repositório 
 
 # Link do vídeo no YouTube
+https://youtu.be/vby8TXEm5r0 

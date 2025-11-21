@@ -3,7 +3,7 @@
 ## Cenário de Uso Implementado
 O cenário escolhido para implementação foi o de Aprovação de Candidato - UC003
 
-## Diagramas e Mapeamento
+## Diagramas e Modelagem
 O comportamento foi modelado através do [Diagrama de Sequência](https://github.com/rutewillemann/ProjetoSoftware/wiki/N2-%E2%80%90-PRJ-2:-Diagramas-do-Cen%C3%A1rio-2-%E2%80%90-Rute). A implementação seguiu o fluxo de mensagens do diagrama, conforme o padrão Boundary-Control-Entity.
 
 ## Mapeamento das Camadas (Boundary-Control-Entity)

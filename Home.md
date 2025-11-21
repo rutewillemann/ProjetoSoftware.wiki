@@ -1,1 +1,1 @@
-Welcome to the ProjetoSoftware wiki!
+Bem-vindo(a) a Wiki do projeto Rede Mais Social (RMS)!
